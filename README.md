@@ -1,4 +1,4 @@
-# BaleTunnel
+# BaleTunnel-Mirza
 
 BaleTunnel is a network tunneling tool that leverages the infrastructure of [Bale Messenger](https://bale.ai) combined with the WebRTC protocol to bypass heavy internet restrictions. Network traffic is transmitted through LiveKit's encrypted DataChannel and appears as a regular voice call within the Bale platform.
 
